@@ -1,0 +1,11 @@
+task_id,similarity_score,pass_fail
+HumanEval/135,0.6173913043478261,fail
+HumanEval/115,0.149812734082397,fail
+HumanEval/131,0.5924050632911393,fail
+HumanEval/55,0.6875,pass
+HumanEval/95,0.019715224534501644,fail
+HumanEval/29,0.5098039215686274,pass
+HumanEval/157,0.3675675675675676,pass
+HumanEval/51,0.47,pass
+HumanEval/101,0.2857142857142857,pass
+HumanEval/145,0.3312883435582822,fail
